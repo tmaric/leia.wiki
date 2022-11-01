@@ -1,4 +1,5 @@
-# Meeting 2022-10-
+
+# Meeting 2022-11-1
 
 - Julian: Implement a FunctionObject that evaluates $`|\nabla \psi| - 1`$ and stores this vol scalar field for visualization in Paraview.
 
