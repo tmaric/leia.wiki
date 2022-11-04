@@ -1,5 +1,12 @@
+# Meeting 2022-11-04
 
-# Meeting 2022-11-1
+- Julian: check out how to refactor error calculation in leiaLevelSetFoam, so that we have the exact $\psi(t=t_{end})$ available only for translation.
+
+One option: use initialization to store an alternative field psiEnd, using the known centroid and radius position at $t=t_{end}$. Then refactor the error calculation function to check if $psiEnd$ exists in 0, to use this field, otherwise, to use the the $\psi(t=0)$ - for cases where the interface doesn't return to original position. 
+
+- Julian: run the 3Ddeformation, 3Dshear, 3Drotation, 3Dtranslation as parameter studies on the workstation: time - CrankNicolson1, space - linear, explicit / source term. The CFL condition is set up already.
+
+# Meeting 2022-11-01
 
 - Julian: Implement a FunctionObject that evaluates $`|\nabla \psi| - 1`$ and stores this vol scalar field for visualization in Paraview.
 
