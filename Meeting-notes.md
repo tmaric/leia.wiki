@@ -6,6 +6,8 @@ One option: use initialization to store an alternative field psiEnd, using the k
 
 - Julian: run the 3Ddeformation, 3Dshear, 3Drotation, 3Dtranslation as parameter studies on the workstation: time - CrankNicolson1, space - linear, explicit / source term. The CFL condition is set up already.
 
+- Julian: implementing the implicit source term without modification. Does it destroy the diagonal dominance of the matrix? Can it be reformulated (Patankar)
+
 # Meeting 2022-11-01
 
 - Julian: Implement a FunctionObject that evaluates $`|\nabla \psi| - 1`$ and stores this vol scalar field for visualization in Paraview.
