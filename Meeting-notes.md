@@ -8,6 +8,8 @@ One option: use initialization to store an alternative field psiEnd, using the k
 
 - Julian: implementing the implicit source term without modification. Does it destroy the diagonal dominance of the matrix? Can it be reformulated (Patankar)
 
+- Julian: in error calculation function, calculate $|\nabla \psi| - 1$ and save it as $gradPsiError$ volScalarField for visualization. 
+
 # Meeting 2022-11-01
 
 - Julian: Implement a FunctionObject that evaluates $`|\nabla \psi| - 1`$ and stores this vol scalar field for visualization in Paraview.
