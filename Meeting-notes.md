@@ -1,3 +1,9 @@
+# Meeting 2022-11-15
+
+- Julian&Tomislav: why are calculated BCs set to (0,0,0) for all boundary patches for U - implement evaluation of U across domain boundaries
+- Tomislav: psi in parallel on MPI boundary for translation has a kink 
+- Julian: check [least squares grad in OpenFOAM](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1fv_1_1leastSquaresGrad.html)
+
 # Meeting 2022-11-04
 
 - Julian: check out how to refactor error calculation in leiaLevelSetFoam, so that we have the exact $\psi(t=t_{end})$ available only for translation.
