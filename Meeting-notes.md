@@ -1,3 +1,9 @@
+# Meeting 2022-12-06
+
+- divRho schemes from multiphase cases test with deformation, shear, rotation, hex-perturbed + poly
+- strong scaling for deformation 
+- Calculate sum(Sf) - for perturbed and polyhedral meshes, does the Gauss divergence law still hold? 
+
 # Meeting 2022-11-15
 
 - Julian&Tomislav: why are calculated BCs set to (0,0,0) for all boundary patches for U - implement evaluation of U across domain boundaries
